@@ -1,0 +1,24 @@
+{
+  "admin": {
+    "password": "d3f1dd7bce49e1856c5195f4b7093ebfc1301f1b81261f4ff8198f6f6a323536",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1798696227.5733454
+  },
+  "hertha": {
+    "password": "ffdf52f819ea9d3cc07315990fe3da82a7b9a5282bcd18c1c477954e22691536",
+    "is_admin": false,
+    "credits": 6,
+    "guilds": [
+      {
+        "guild_id": "2060510822",
+        "clan_id": "2060510822",
+        "count": 4,
+        "region": "NA",
+        "at": 1798696862.0889685
+      }
+    ],
+    "created": 1798696227.633291
+  }
+}

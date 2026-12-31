@@ -1,0 +1,9 @@
+aiohttp
+httpx
+requests
+urllib3
+pycryptodome
+protobuf>=6.31.1
+protobuf-decoder
+google-play-scraper
+uvloop; platform_system != "Windows"

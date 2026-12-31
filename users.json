@@ -1,0 +1,67 @@
+{
+  "admin": {
+    "password": "376b2285ed663517f606f84e7d2e271406e97d3ee1331c33947c58a81ee51ad1",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1798696227.5733454
+  },
+  "hertha": {
+    "password": "ffdf52f819ea9d3cc07315990fe3da82a7b9a5282bcd18c1c477954e22691536",
+    "is_admin": false,
+    "credits": 6,
+    "guilds": [
+      {
+        "guild_id": "2060510822",
+        "clan_id": "2060510822",
+        "count": 4,
+        "region": "NA",
+        "at": 1798696862.0889685
+      }
+    ],
+    "created": 1798696227.633291
+  },
+  "gay123": {
+    "password": "b869812a86eaab0fba4818a6a7917ea5a6bf8687f29cb7855c994c8348c8306a",
+    "is_admin": false,
+    "credits": 10,
+    "guilds": [
+      {
+        "guild_id": "3098833910",
+        "clan_id": "3098833910",
+        "count": 4,
+        "region": "VN",
+        "at": 1798704457.1555467
+      },
+      {
+        "guild_id": "3109060201",
+        "clan_id": "3109060201",
+        "count": 4,
+        "region": "VN",
+        "at": 1798705160.074789
+      },
+      {
+        "guild_id": "3098833910",
+        "clan_id": "3098833910",
+        "count": 4,
+        "region": "VN",
+        "at": 1798705451.2543669
+      },
+      {
+        "guild_id": "3098833910",
+        "clan_id": "3098833910",
+        "count": 4,
+        "region": "VN",
+        "at": 1798705631.4263928
+      },
+      {
+        "guild_id": "3098833910",
+        "clan_id": "3098833910",
+        "count": 4,
+        "region": "VN",
+        "at": 1798705726.381551
+      }
+    ],
+    "created": 1798703971.1990776
+  }
+}
